@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SIGNAL / NOISE — AI Strategy Simulator</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div>
+        <p class="eyebrow">LIVE MATCH / HUMAN SEAT</p>
+        <h1>SIGNAL <span>/</span> NOISE</h1>
+      </div>
+      <div class="round-lock">
+        <span id="round-label">ROUND 1 / 8</span>
+        <button id="reset-button" type="button">NEW MATCH</button>
+      </div>
+    </header>
+
+    <main class="shell">
+      <section class="map-panel">
+        <div class="panel-heading">
+          <div>
+            <p class="eyebrow">PHYSICAL GRID</p>
+            <h2>19-Hex Theater</h2>
+          </div>
+          <div class="legend">
+            <span><i class="dot relay"></i>Relay</span>
+            <span><i class="dot vault"></i>Vault</span>
+            <span><i class="dot market"></i>Market</span>
+            <span><i class="dot void"></i>Void</span>
+          </div>
+        </div>
+        <svg id="hex-map" viewBox="0 0 900 620" aria-label="Signal Noise game board"></svg>
+      </section>
+
+      <aside class="side-rail">
+        <section class="status-card">
+          <p class="eyebrow">YOUR ECONOMY</p>
+          <div class="resource-row">
+            <div><strong id="credits">8</strong><span>CR</span></div>
+            <div><strong id="bandwidth">3</strong><span>BW</span></div>
+            <div><strong id="faction">Cartographer</strong><span>FACTION</span></div>
+          </div>
+        </section>
+
+        <section class="law-card">
+          <p class="eyebrow">ACTIVE LAWS</p>
+          <ol id="laws"></ol>
+        </section>
+
+        <section class="market-card">
+          <p class="eyebrow">SHARED MARKET</p>
+          <div><strong id="market-price">2</strong><span>CR / BUNDLE</span></div>
+        </section>
+      </aside>
+
+      <section class="turn-panel">
+        <div class="panel-heading">
+          <div>
+            <p class="eyebrow">SEALED ORDERS</p>
+            <h2>Submit this round</h2>
+          </div>
+          <p id="clock-label" class="clock">AI VIEW READY</p>
+        </div>
+
+        <form id="turn-form">
+          <fieldset>
+            <legend>Public claim</legend>
+            <label>Target
+              <select id="claim-target"></select>
+            </label>
+            <label>Claimed owner
+              <select id="claim-owner">
+                <option value="">Unowned</option>
+                <option>AI_1</option>
+                <option>AI_2</option>
+                <option>AI_3</option>
+                <option>AI_4</option>
+              </select>
+            </label>
+            <label>Stake
+              <select id="claim-stake">
+                <option value="1">1 CR</option>
+                <option value="2">2 CR</option>
+                <option value="3">3 CR</option>
+              </select>
+            </label>
+          </fieldset>
+
+          <fieldset>
+            <legend>Simultaneous orders</legend>
+            <label>Expand
+              <select id="expand"><option value="">None</option></select>
+            </label>
+            <label>Link
+              <select id="link"><option value="">None</option></select>
+            </label>
+            <label>Scan
+              <select id="scan"><option value="">None</option></select>
+            </label>
+            <label>Audit
+              <select id="audit"><option value="">None</option></select>
+            </label>
+            <label class="check"><input id="buy-market" type="checkbox" /> Buy market bundle</label>
+          </fieldset>
+
+          <fieldset id="law-fieldset" hidden>
+            <legend>Law vote</legend>
+            <label>Add law
+              <select id="vote-add"><option value="">None</option></select>
+            </label>
+            <label>Replace law
+              <select id="vote-drop"><option value="">None</option></select>
+            </label>
+            <label>Credits to back
+              <input id="vote-cr" type="number" min="1" value="1" />
+            </label>
+          </fieldset>
+
+          <button class="resolve-button" type="submit">RESOLVE ROUND</button>
+        </form>
+      </section>
+
+      <section class="intel-panel">
+        <div class="panel-heading">
+          <div>
+            <p class="eyebrow">EPISTEMIC FEED</p>
+            <h2>Public claims</h2>
+          </div>
+        </div>
+        <div id="claims" class="claims"></div>
+      </section>
+
+      <section class="events-panel">
+        <div class="panel-heading">
+          <div>
+            <p class="eyebrow">RESOLUTION LOG</p>
+            <h2>Latest events</h2>
+          </div>
+        </div>
+        <ol id="events" class="events"></ol>
+      </section>
+    </main>
+
+    <dialog id="result-dialog">
+      <button id="close-result" type="button" aria-label="Close">×</button>
+      <p class="eyebrow">FINAL OAS</p>
+      <h2 id="winner-title"></h2>
+      <div id="final-scores"></div>
+    </dialog>
+
+    <script src="/app.js"></script>
+  </body>
+</html>

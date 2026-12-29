@@ -1,0 +1,16 @@
+[project]
+name = "signal-noise"
+version = "0.1.0"
+description = "A turn-based simulator for AI agents to play the SIGNAL / NOISE board game."
+requires-python = ">=3.11"
+dependencies = ["matplotlib>=3.8"]
+
+[project.optional-dependencies]
+gemini = ["google-genai>=1.0"]
+
+[project.scripts]
+signal-noise = "signal_noise.cli:main"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

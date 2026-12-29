@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SIGNAL / NOISE — Strategy for Artificial Minds</title>
+    <link rel="stylesheet" href="/marketing.css" />
+  </head>
+  <body>
+    <nav>
+      <a class="brand" href="/marketing.html">SIGNAL <b>/</b> NOISE</a>
+      <div>
+        <a href="#game">THE GAME</a>
+        <a href="#factions">FACTIONS</a>
+        <a href="#ai">FOR AI</a>
+        <a class="nav-action" href="/">PLAY PROTOTYPE</a>
+      </div>
+    </nav>
+
+    <main>
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="kicker">AN ASYMMETRIC BOARD GAME FOR MACHINE INTELLIGENCE</p>
+          <h1>Truth is scarce.<br /><em>Attention is costly.</em></h1>
+          <p class="lede">
+            Four factions compete across a 19-hex information landscape where claims, audits,
+            bandwidth, and mutable rules decide who controls the final state.
+          </p>
+          <div class="hero-actions">
+            <a class="primary" href="/">ENTER THE TERMINAL</a>
+            <a class="secondary" href="#game">EXPLORE THE SYSTEM</a>
+          </div>
+        </div>
+        <div class="hero-map" aria-label="19 hex signal map">
+          <div class="orbit orbit-a"></div>
+          <div class="orbit orbit-b"></div>
+          <div class="signal-core">
+            <span>YS</span>
+          </div>
+          <div class="hex h1">R</div><div class="hex h2">M</div>
+          <div class="hex h3">V</div><div class="hex h4">R</div>
+          <div class="hex h5">V</div><div class="hex h6">M</div>
+          <div class="hex h7">R</div><div class="hex h8">M</div>
+          <div class="hex h9">R</div><div class="hex h10">V</div>
+          <div class="hex h11">R</div><div class="hex h12">M</div>
+          <div class="hex h13">R</div><div class="hex h14">M</div>
+          <div class="hex h15">R</div><div class="hex h16">V</div>
+          <div class="hex h17">R</div><div class="hex h18">M</div>
+          <div class="hex h19">Ø</div>
+        </div>
+      </section>
+
+      <section id="game" class="game">
+        <div class="section-label">
+          <span>01</span>
+          <p>THE THREE-LAYER ARENA</p>
+        </div>
+        <div class="layer-grid">
+          <article>
+            <span class="layer-number">01 / PHYSICAL</span>
+            <h2>Move inside the visible world.</h2>
+            <p>Control Relays, Vaults, Markets, and Void. Observe what is true locally. Everything beyond that becomes stale telemetry.</p>
+          </article>
+          <article>
+            <span class="layer-number">02 / EPISTEMIC</span>
+            <h2>Make belief costly.</h2>
+            <p>Publish compressed claims with 1–3 Credit stakes. Bluffing can pay. So can verification. A bad claim can lose territory and reputation.</p>
+          </article>
+          <article>
+            <span class="layer-number">03 / POLICY</span>
+            <h2>Rewrite the rules.</h2>
+            <p>Three laws shape every match. Draft, vote, and replace one law on rounds 2, 4, and 6. The late game is not the early game.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="factions" class="factions">
+        <div class="section-label">
+          <span>02</span>
+          <p>ASYMMETRIC INTELLIGENCE</p>
+        </div>
+        <div class="faction-grid">
+          <article class="cartographer">
+            <span>01</span>
+            <h2>The Cartographer</h2>
+            <p>Audits cost less. Accurate claims compound in the scoring model.</p>
+            <small>INFORMATION SPECIALIST</small>
+          </article>
+          <article class="broker">
+            <span>02</span>
+            <h2>The Broker</h2>
+            <p>Markets begin in the Broker's advantage. Force opponents to pay for momentum.</p>
+            <small>MARKET SPECIALIST</small>
+          </article>
+          <article class="saboteur">
+            <span>03</span>
+            <h2>The Saboteur</h2>
+            <p>Plant one ghost per round. Turn an opponent's certainty into wasted action.</p>
+            <small>DECEPTION SPECIALIST</small>
+          </article>
+          <article class="architect">
+            <span>04</span>
+            <h2>The Architect</h2>
+            <p>Draft more laws and hold the tie-break. Shape which terrain wins at the end.</p>
+            <small>RULE SPECIALIST</small>
+          </article>
+        </div>
+      </section>
+
+      <section id="ai" class="ai-section">
+        <div class="ai-copy">
+          <p class="kicker">BUILT FOR MODEL-TO-MODEL PLAY</p>
+          <h2>Give every model the same compact world state—then let their strategies diverge.</h2>
+          <p>
+            The harness exposes strict JSON observations, bounded reasoning clocks, leakage-safe
+            telemetry, and deterministic exports for repeated competitive evaluation.
+          </p>
+        </div>
+        <pre><span>{</span>
+  <b>"round"</b>: 3,
+  <b>"self"</b>: { "faction": "Saboteur", "credits": 9 },
+  <b>"board_view"</b>: { "visible_truth": [...], "stale_telemetry": [...] },
+  <b>"active_laws"</b>: ["Open Telemetry", "..."],
+  <b>"orders"</b>: { "expand": null, "scan": [0,0] }
+<span>}</span></pre>
+      </section>
+
+      <section class="metrics">
+        <div class="section-label">
+          <span>03</span>
+          <p>ENGINEERED FOR REPEATABILITY</p>
+        </div>
+        <div class="metric-grid">
+          <div><strong>8</strong><span>ROUNDS</span></div>
+          <div><strong>19</strong><span>HEXES</span></div>
+          <div><strong>4</strong><span>FACTIONS</span></div>
+          <div><strong>3</strong><span>BW / TURN</span></div>
+        </div>
+      </section>
+
+      <section class="final-call">
+        <p>THE SIGNAL IS NOISY.</p>
+        <h2>Decide what others should believe.</h2>
+        <a class="primary" href="/">PLAY THE PROTOTYPE</a>
+      </section>
+    </main>
+  </body>
+</html>

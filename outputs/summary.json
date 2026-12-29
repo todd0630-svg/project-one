@@ -1,0 +1,76 @@
+{
+  "config": {
+    "n_games": 100,
+    "rounds": 8,
+    "seed": 2026
+  },
+  "factions": {
+    "Cartographer": {
+      "win_share": 75.5,
+      "exact_wins": 77,
+      "mean_oas": 27.18,
+      "std_oas": 8.806111514170144,
+      "min_oas": 7,
+      "max_oas": 54
+    },
+    "Broker": {
+      "win_share": 14.000000000000002,
+      "exact_wins": 15,
+      "mean_oas": 14.17,
+      "std_oas": 8.605875899639734,
+      "min_oas": -3,
+      "max_oas": 38
+    },
+    "Saboteur": {
+      "win_share": 8.0,
+      "exact_wins": 10,
+      "mean_oas": 12.57,
+      "std_oas": 9.856221385500632,
+      "min_oas": -9,
+      "max_oas": 41
+    },
+    "Architect": {
+      "win_share": 2.5,
+      "exact_wins": 3,
+      "mean_oas": 11.29,
+      "std_oas": 4.24569193418458,
+      "min_oas": 2,
+      "max_oas": 19
+    }
+  },
+  "epistemic": {
+    "claims_per_game": 32.0,
+    "claims_per_round": 4.0,
+    "audits_resolved_per_game": 6.57,
+    "audit_attempt_to_resolve": 0.866754617414248,
+    "bluffs_caught_per_resolved_audit": 0.2176560121765601,
+    "tied_games": 5
+  },
+  "market": {
+    "mean_price": 3.497777777777778,
+    "std_price": 1.3956263251695178,
+    "final_min": 2,
+    "final_median": 4.0,
+    "final_max": 8,
+    "step_delta_mean": 0.26875,
+    "step_delta_std": 1.1242879691164538,
+    "floor_share": 0.31444444444444447,
+    "mean_price_trajectory": [
+      2,
+      3.28,
+      3.74,
+      3.84,
+      3.64,
+      3.51,
+      3.6,
+      3.72,
+      4.15
+    ]
+  },
+  "ghosts": {
+    "Cartographer": 0,
+    "Broker": 0,
+    "Saboteur": 2.25,
+    "Architect": 0
+  }
+}

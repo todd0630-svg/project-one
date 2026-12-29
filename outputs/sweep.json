@@ -1,0 +1,208 @@
+{
+  "config": {
+    "n_games": 20,
+    "rounds": 8,
+    "seed": 2026,
+    "configs_evaluated": 9
+  },
+  "rows": [
+    {
+      "label": "decay=0/slope=1/audit=3x(+1)",
+      "balance": {
+        "market_decay_no_buy": 0,
+        "market_slope": 1,
+        "market_floor": 2,
+        "audit_base_mult": 3,
+        "high_stakes_extra_mult": 1
+      },
+      "win_rates": {
+        "Cartographer": 32.5,
+        "Broker": 12.5,
+        "Saboteur": 40.0,
+        "Architect": 15.0
+      },
+      "spread_pts": 27.5,
+      "audits_per_game": 5.65,
+      "bluff_catch_rate": 30.08849557522124,
+      "mean_price": 4.377777777777778,
+      "price_std": 1.5991510093225354,
+      "floor_share": 16.666666666666664
+    },
+    {
+      "label": "decay=1/slope=1/audit=3x(+1)",
+      "balance": {
+        "market_decay_no_buy": 1,
+        "market_slope": 1,
+        "market_floor": 2,
+        "audit_base_mult": 3,
+        "high_stakes_extra_mult": 1
+      },
+      "win_rates": {
+        "Cartographer": 35.0,
+        "Broker": 15.0,
+        "Saboteur": 40.0,
+        "Architect": 10.0
+      },
+      "spread_pts": 30.0,
+      "audits_per_game": 5.8,
+      "bluff_catch_rate": 27.586206896551722,
+      "mean_price": 3.4,
+      "price_std": 1.2587471725666137,
+      "floor_share": 30.0
+    },
+    {
+      "label": "decay=1/slope=1/audit=2x(+1)",
+      "balance": {
+        "market_decay_no_buy": 1,
+        "market_slope": 1,
+        "market_floor": 2,
+        "audit_base_mult": 2,
+        "high_stakes_extra_mult": 1
+      },
+      "win_rates": {
+        "Cartographer": 45.0,
+        "Broker": 15.0,
+        "Saboteur": 30.0,
+        "Architect": 10.0
+      },
+      "spread_pts": 35.0,
+      "audits_per_game": 5.65,
+      "bluff_catch_rate": 28.31858407079646,
+      "mean_price": 3.3833333333333333,
+      "price_std": 1.2704985897932617,
+      "floor_share": 30.555555555555557
+    },
+    {
+      "label": "decay=2/slope=1/audit=3x(+1)",
+      "balance": {
+        "market_decay_no_buy": 2,
+        "market_slope": 1,
+        "market_floor": 2,
+        "audit_base_mult": 3,
+        "high_stakes_extra_mult": 1
+      },
+      "win_rates": {
+        "Cartographer": 42.5,
+        "Broker": 2.5,
+        "Saboteur": 42.5,
+        "Architect": 12.5
+      },
+      "spread_pts": 40.0,
+      "audits_per_game": 5.75,
+      "bluff_catch_rate": 32.17391304347826,
+      "mean_price": 3,
+      "price_std": 1.1832159566199232,
+      "floor_share": 46.666666666666664
+    },
+    {
+      "label": "decay=0/slope=1/audit=2x(+1)",
+      "balance": {
+        "market_decay_no_buy": 0,
+        "market_slope": 1,
+        "market_floor": 2,
+        "audit_base_mult": 2,
+        "high_stakes_extra_mult": 1
+      },
+      "win_rates": {
+        "Cartographer": 47.5,
+        "Broker": 7.5,
+        "Saboteur": 30.0,
+        "Architect": 15.0
+      },
+      "spread_pts": 40.0,
+      "audits_per_game": 5.65,
+      "bluff_catch_rate": 32.743362831858406,
+      "mean_price": 4.355555555555555,
+      "price_std": 1.5585685106754645,
+      "floor_share": 16.11111111111111
+    },
+    {
+      "label": "decay=2/slope=1/audit=2x(+1)",
+      "balance": {
+        "market_decay_no_buy": 2,
+        "market_slope": 1,
+        "market_floor": 2,
+        "audit_base_mult": 2,
+        "high_stakes_extra_mult": 1
+      },
+      "win_rates": {
+        "Cartographer": 50.0,
+        "Broker": 0.0,
+        "Saboteur": 35.0,
+        "Architect": 15.0
+      },
+      "spread_pts": 50.0,
+      "audits_per_game": 5.7,
+      "bluff_catch_rate": 35.96491228070175,
+      "mean_price": 2.9944444444444445,
+      "price_std": 1.1855482661444132,
+      "floor_share": 46.666666666666664
+    },
+    {
+      "label": "decay=0/slope=1/audit=1x(+1)",
+      "balance": {
+        "market_decay_no_buy": 0,
+        "market_slope": 1,
+        "market_floor": 2,
+        "audit_base_mult": 1,
+        "high_stakes_extra_mult": 1
+      },
+      "win_rates": {
+        "Cartographer": 57.49999999999999,
+        "Broker": 17.5,
+        "Saboteur": 20.0,
+        "Architect": 5.0
+      },
+      "spread_pts": 52.49999999999999,
+      "audits_per_game": 5.85,
+      "bluff_catch_rate": 32.47863247863248,
+      "mean_price": 4.283333333333333,
+      "price_std": 1.3995038803487152,
+      "floor_share": 15.0
+    },
+    {
+      "label": "decay=1/slope=1/audit=1x(+1)",
+      "balance": {
+        "market_decay_no_buy": 1,
+        "market_slope": 1,
+        "market_floor": 2,
+        "audit_base_mult": 1,
+        "high_stakes_extra_mult": 1
+      },
+      "win_rates": {
+        "Cartographer": 65.0,
+        "Broker": 15.0,
+        "Saboteur": 20.0,
+        "Architect": 0.0
+      },
+      "spread_pts": 65.0,
+      "audits_per_game": 5.8,
+      "bluff_catch_rate": 30.17241379310345,
+      "mean_price": 3.35,
+      "price_std": 1.2448783965601709,
+      "floor_share": 30.555555555555557
+    },
+    {
+      "label": "decay=2/slope=1/audit=1x(+1)",
+      "balance": {
+        "market_decay_no_buy": 2,
+        "market_slope": 1,
+        "market_floor": 2,
+        "audit_base_mult": 1,
+        "high_stakes_extra_mult": 1
+      },
+      "win_rates": {
+        "Cartographer": 70.0,
+        "Broker": 0.0,
+        "Saboteur": 30.0,
+        "Architect": 0.0
+      },
+      "spread_pts": 70.0,
+      "audits_per_game": 5.8,
+      "bluff_catch_rate": 31.03448275862069,
+      "mean_price": 3,
+      "price_std": 1.1785113019775793,
+      "floor_share": 45.0
+    }
+  ]
+}

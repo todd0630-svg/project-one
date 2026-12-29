@@ -1,0 +1,5 @@
+faction,win_share,exact_wins,mean_oas,std_oas,min_oas,max_oas
+Cartographer,75.5,77,27.18,8.806111514170144,7,54
+Broker,14.000000000000002,15,14.17,8.605875899639734,-3,38
+Saboteur,8.0,10,12.57,9.856221385500632,-9,41
+Architect,2.5,3,11.29,4.24569193418458,2,19

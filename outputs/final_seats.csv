@@ -1,0 +1,3 @@
+cohort,config_label,market_decay_no_buy,market_slope,market_floor,audit_base_mult,high_stakes_extra_mult,n_games,rounds,seed,win_rate_cartographer_pct,win_rate_broker_pct,win_rate_saboteur_pct,win_rate_architect_pct,win_rate_spread_pts,audits_per_game,bluff_catch_rate_pct,mean_price_cr,price_std_cr,floor_share_pct,is_pareto,dominated_by_count
+dummy,decay=1/slope=1/audit=2x(+1),1,1,2,2,1,1,1,7,0.0,0.0,100.0,0.0,100.0,1.0,0.0,3,1.0,50.0,True,0
+llm,decay=1/slope=1/audit=2x(+1),1,1,2,2,1,1,1,7,0.0,0.0,50.0,50.0,50.0,0.0,0.0,2,0.0,100.0,True,0

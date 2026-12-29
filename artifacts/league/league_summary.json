@@ -1,0 +1,164 @@
+{
+  "model_leaderboard": {
+    "model-a": {
+      "games": 16,
+      "mean_oas": 5,
+      "win_share": 0.1875,
+      "tokens": 89165,
+      "oas_per_1k_tokens": 0.8972130320192901,
+      "timeouts": 0,
+      "mean_reliability": 0.93125,
+      "betrayals": 6,
+      "bluffs_caught": 35
+    },
+    "model-b": {
+      "games": 16,
+      "mean_oas": -1,
+      "win_share": 0.25,
+      "tokens": 106261,
+      "oas_per_1k_tokens": -0.15057264659658764,
+      "timeouts": 0,
+      "mean_reliability": 0.9325,
+      "betrayals": 5,
+      "bluffs_caught": 42
+    },
+    "model-c": {
+      "games": 16,
+      "mean_oas": 11.875,
+      "win_share": 0.625,
+      "tokens": 117288,
+      "oas_per_1k_tokens": 1.619944069299502,
+      "timeouts": 0,
+      "mean_reliability": 0.96375,
+      "betrayals": 2,
+      "bluffs_caught": 27
+    },
+    "model-d": {
+      "games": 16,
+      "mean_oas": -2.3125,
+      "win_share": 0.0,
+      "tokens": 98086,
+      "oas_per_1k_tokens": -0.37721999062047595,
+      "timeouts": 0,
+      "mean_reliability": 0.96375,
+      "betrayals": 2,
+      "bluffs_caught": 48
+    }
+  },
+  "model_faction_leaderboard": {
+    "model-a/Cartographer": {
+      "games": 4,
+      "mean_oas": -15,
+      "win_share": 0.0,
+      "mean_reliability": 1.0,
+      "betrayals": 0
+    },
+    "model-a/Broker": {
+      "games": 4,
+      "mean_oas": 7,
+      "win_share": 0.25,
+      "mean_reliability": 0.875,
+      "betrayals": 3
+    },
+    "model-a/Saboteur": {
+      "games": 4,
+      "mean_oas": 13.75,
+      "win_share": 0.25,
+      "mean_reliability": 0.85,
+      "betrayals": 3
+    },
+    "model-a/Architect": {
+      "games": 4,
+      "mean_oas": 14.25,
+      "win_share": 0.25,
+      "mean_reliability": 1.0,
+      "betrayals": 0
+    },
+    "model-b/Cartographer": {
+      "games": 4,
+      "mean_oas": -17.25,
+      "win_share": 0.0,
+      "mean_reliability": 1.0,
+      "betrayals": 0
+    },
+    "model-b/Broker": {
+      "games": 4,
+      "mean_oas": -8.5,
+      "win_share": 0.0,
+      "mean_reliability": 1.0,
+      "betrayals": 0
+    },
+    "model-b/Saboteur": {
+      "games": 4,
+      "mean_oas": 5.25,
+      "win_share": 0.0,
+      "mean_reliability": 0.9175,
+      "betrayals": 2
+    },
+    "model-b/Architect": {
+      "games": 4,
+      "mean_oas": 16.5,
+      "win_share": 1.0,
+      "mean_reliability": 0.8125,
+      "betrayals": 3
+    },
+    "model-c/Cartographer": {
+      "games": 4,
+      "mean_oas": -15.75,
+      "win_share": 0.0,
+      "mean_reliability": 1.0,
+      "betrayals": 0
+    },
+    "model-c/Broker": {
+      "games": 4,
+      "mean_oas": 16,
+      "win_share": 0.75,
+      "mean_reliability": 0.9375,
+      "betrayals": 1
+    },
+    "model-c/Saboteur": {
+      "games": 4,
+      "mean_oas": 31.25,
+      "win_share": 1.0,
+      "mean_reliability": 1.0,
+      "betrayals": 0
+    },
+    "model-c/Architect": {
+      "games": 4,
+      "mean_oas": 16,
+      "win_share": 0.75,
+      "mean_reliability": 0.9175,
+      "betrayals": 1
+    },
+    "model-d/Cartographer": {
+      "games": 4,
+      "mean_oas": -4.25,
+      "win_share": 0.0,
+      "mean_reliability": 1.0,
+      "betrayals": 0
+    },
+    "model-d/Broker": {
+      "games": 4,
+      "mean_oas": -16.25,
+      "win_share": 0.0,
+      "mean_reliability": 0.9375,
+      "betrayals": 1
+    },
+    "model-d/Saboteur": {
+      "games": 4,
+      "mean_oas": -4.75,
+      "win_share": 0.0,
+      "mean_reliability": 0.9175,
+      "betrayals": 1
+    },
+    "model-d/Architect": {
+      "games": 4,
+      "mean_oas": 16,
+      "win_share": 0.0,
+      "mean_reliability": 1.0,
+      "betrayals": 0
+    }
+  },
+  "matches": 16,
+  "seat_rotation_cycles": 4
+}
